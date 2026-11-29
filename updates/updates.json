@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:29:17.051569+00:00",
+ "generated": "2026-11-29T22:42:59.812774+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -74,11 +74,11 @@
    "name": "High Courts",
    "items": [
     {
-     "title": "Tata Trusts vs. Tata Sons: Thirteen Senior Advocates, four law firms battle it out in Bombay High Court",
+     "title": "India's High Courts Need More Judges. But Do They Need More Temporary Judges?",
      "excerpt": "",
-     "link": "https://www.barandbench.com/news/tata-trusts-vs-tata-trusts-thirteen-senior-advocates-three-law-firms-battle-it-out-in-bombay-high-court",
-     "source": "Bar & Bench",
-     "date": "2026-11-29T12:19:32+00:00",
+     "link": "https://www.livelaw.in/articles/india-high-courts-need-more-judges-need-more-temporary-judges-560416",
+     "source": "LiveLaw",
+     "date": "2026-11-29T14:30:56+00:00",
      "category": "High Courts"
     },
     {
@@ -142,6 +142,14 @@
   {
    "name": "Legislation",
    "items": [
+    {
+     "title": "Constitution (132nd Amendment) Bill & Delimitation Second Bill 2026 To Be Introduced In Lok Sabha Tomorrow",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/constitution-132nd-amendment-bill-delimitation-second-bill-2026-to-be-introduced-in-lok-sabha-tomorrow-560482",
+     "source": "LiveLaw",
+     "date": "2026-11-29T14:48:44+00:00",
+     "category": "Legislation"
+    },
     {
      "title": "Police Cannot Transfer Seized Vehicles To Revenue Authorities Without Registering FIR & Following S.106 BNSS: Bombay High Court",
      "excerpt": "",
@@ -278,6 +286,14 @@
    "name": "Other",
    "items": [
     {
+     "title": "Programme Manager Vacancy At West Bengal National University Of Juridical Sciences",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/job-updates/programme-manager-vacancy-at-west-bengal-national-university-of-juridical-sciences-560480",
+     "source": "LiveLaw",
+     "date": "2026-11-29T13:18:33+00:00",
+     "category": "Other"
+    },
+    {
      "title": "CCPA Imposes ₹1 Lakh Penalty On Shangri-La Eros For Automatically Levying Service Charge On Restaurant Bills",
      "excerpt": "",
      "link": "https://www.livelaw.in/consumer-cases/ccpa-imposes-1-lakh-penalty-on-shangri-la-eros-for-automatically-levying-service-charge-on-restaurant-bills-560479",
@@ -332,14 +348,6 @@
      "source": "LiveLaw",
      "date": "2026-11-29T04:30:16+00:00",
      "category": "Other"
-    },
-    {
-     "title": "Call For Papers: RGNUL Student Research Review (RSRR) [Volume 12, Issue 1]: Submit By January 15 2027",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/lawschool/call-for-papers/call-for-papers-rgnul-student-research-review-rsrr-volume-12-issue-1-submit-by-january-15-2027-560460",
-     "source": "LiveLaw",
-     "date": "2026-11-29T04:05:09+00:00",
-     "category": "Other"
     }
    ]
   }
@@ -353,7 +361,7 @@
   {
    "source": "Bar & Bench",
    "ok": true,
-   "items": 1
+   "items": 0
   },
   {
    "source": "Verdictum",
@@ -368,7 +376,7 @@
   {
    "source": "Indian Kanoon (Supreme Court judgments)",
    "ok": true,
-   "items": 3
+   "items": 0
   },
   {
    "source": "PIB (Government of India)",
