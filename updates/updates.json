@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T16:56:41.034565+00:00",
+ "generated": "2026-11-29T01:22:14.729825+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -74,6 +74,14 @@
    "name": "High Courts",
    "items": [
     {
+     "title": "LiveLaw High Courts Daily Highlights: November 28, 2026",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/all-high-courts/high-courts-daily-highlights-november-28-2026-560457",
+     "source": "LiveLaw",
+     "date": "2026-11-28T18:15:59+00:00",
+     "category": "High Courts"
+    },
+    {
      "title": "“Apprehension Not Imaginary”: J&K&L High Court Upholds Detention After Preventive Measures Failed To Deter Alleged Anti-National Activities",
      "excerpt": "",
      "link": "https://www.livelaw.in/high-court/jammu-kashmir/apprehension-is-not-imaginary-jk-high-court-upholds-psa-detention-after-repeated-preventive-measures-failed-to-deter-alleged-anti-national-activities-560403",
@@ -119,14 +127,6 @@
      "link": "https://www.verdictum.in/calcutta-high-court/quashes-speaker-recognition-expelled-tmc-mla-ritabrata-banerjee-1626681",
      "source": "Verdictum",
      "date": "2026-11-28T14:50:16+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "How did IndianOil-Adani Gas access affidavit not part of court record? Delhi High Court summons company's official",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/how-did-indianoil-adani-gas-access-affidavit-not-part-of-court-record-delhi-high-court-summons-companys-official",
-     "source": "Bar & Bench",
-     "date": "2026-11-28T14:38:32+00:00",
      "category": "High Courts"
     },
     {
@@ -310,27 +310,11 @@
      "category": "Other"
     },
     {
-     "title": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/sonia-gandhis-name-was-included-in-voters-list-before-she-became-indian-citizen-delhi-police-tells-delhi-court",
-     "source": "Bar & Bench",
-     "date": "2026-11-28T14:52:21+00:00",
-     "category": "Other"
-    },
-    {
      "title": "Algorithm Of Silence: How India Is Automating Suppression Of Speech",
      "excerpt": "",
      "link": "https://www.livelaw.in/articles/algorithm-silence-how-india-automating-suppression-speech-560289",
      "source": "LiveLaw",
      "date": "2026-11-28T14:30:26+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "Justice constrained to legal formality: Pushing citizens back to the law of Karma",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/columns/justice-constrained-to-legal-formality-pushing-citizens-back-to-the-law-of-karma",
-     "source": "Bar & Bench",
-     "date": "2026-11-28T13:40:31+00:00",
      "category": "Other"
     },
     {
@@ -356,6 +340,22 @@
      "source": "LiveLaw",
      "date": "2026-11-28T12:33:20+00:00",
      "category": "Other"
+    },
+    {
+     "title": "Justice Satish Chandra Sharma Retires, Propriety Question Remains",
+     "excerpt": "A cloud of perceived bias hangs over Justice Sharma's CEC verdict.",
+     "link": "https://www.livelaw.in/articles/justice-satish-chandra-sharma-retires-propriety-question-remains-560431",
+     "source": "LiveLaw",
+     "date": "2026-11-28T12:03:39+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Rethinking Personality Rights In Age Of Non-Commercial Deepfakes",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/articles/rethinking-personality-rights-age-non-commercial-deepfakes-560419",
+     "source": "LiveLaw",
+     "date": "2026-11-28T10:41:39+00:00",
+     "category": "Other"
     }
    ]
   }
@@ -369,7 +369,7 @@
   {
    "source": "Bar & Bench",
    "ok": true,
-   "items": 9
+   "items": 0
   },
   {
    "source": "Verdictum",
@@ -384,7 +384,7 @@
   {
    "source": "Indian Kanoon (Supreme Court judgments)",
    "ok": true,
-   "items": 7
+   "items": 3
   },
   {
    "source": "PIB (Government of India)",
