@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-06T13:38:07.199726+00:00",
+ "generated": "2026-12-06T22:48:47.730957+00:00",
  "categories": [
   {
    "name": "Supreme Court",
    "items": [
+    {
+     "title": "Interest On Statutory Interest Can Be Awarded In Cases Of Inordinate Delay In Income Tax Refund: Supreme Court",
+     "excerpt": "Upholding interest on interest for an assessee who waited nearly two decades, the Court criticised the Department's 'obstinate stance' in not computing statutorily prescribed interest on refunds.",
+     "link": "https://www.verdictum.in/supreme-court/2026-insc-1315-union-of-india-ors-v-kanhaiya-lal-1627177",
+     "source": "Verdictum",
+     "date": "2026-12-06T15:00:13+00:00",
+     "category": "Supreme Court"
+    },
+    {
+     "title": "Mamata Banerjee Moves Supreme Court To Intervene In Challenge To Election Commissioners Appointment Act",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/mamata-banerjee-moves-supreme-court-to-intervene-in-challenge-to-election-commissioners-appointment-act-561385",
+     "source": "LiveLaw",
+     "date": "2026-12-06T13:43:48+00:00",
+     "category": "Supreme Court"
+    },
     {
      "title": "Writ Of Mandamus Cannot Ordinarily Be Used To Secure Specific Performance Of Tender Contract Or Determinable Damages: Supreme Court",
      "excerpt": "The Court found that no contract was concluded on the basis that the appellant was identified as the highest bidder, because the prescribed Letter of Award was never issued.",
@@ -50,22 +66,6 @@
      "link": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-dismisses-plea-special-courts-mlcs-petitioner-approach-supreme-court-561341",
      "source": "LiveLaw",
      "date": "2026-12-05T14:31:00+00:00",
-     "category": "Supreme Court"
-    },
-    {
-     "title": "No Fresh Probe Into Matters Covered By Vantara SIT: Supreme Court Refers Wildlife Import Question To Larger Bench",
-     "excerpt": "Clarifying that the Justice Chelameswar-led SIT's findings won't be reopened, the SC also allowed Vantara to rely on its orders before foreign forums.",
-     "link": "https://www.verdictum.in/supreme-court/no-fresh-probe-matters-closed-vantara-sit-findings-1627148",
-     "source": "Verdictum",
-     "date": "2026-12-05T14:30:57+00:00",
-     "category": "Supreme Court"
-    },
-    {
-     "title": "No Circulation Of Letters For Adjournment To File Counter Or Rejoinder Affidavits: Supreme Court",
-     "excerpt": "The Court said circulation of letters is meant for situations such as a counsel being indisposed.",
-     "link": "https://www.verdictum.in/supreme-court/no-letters-adjournment-file-counter-rejoinder-affidavit-1627145",
-     "source": "Verdictum",
-     "date": "2026-12-05T13:50:26+00:00",
      "category": "Supreme Court"
     }
    ]
@@ -233,6 +233,14 @@
    "name": "Other",
    "items": [
     {
+     "title": "Winter Internship Programme At Odisha Human Rights Commission",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/job-updates/winter-internship-programme-at-odisha-human-rights-commission-561383",
+     "source": "LiveLaw",
+     "date": "2026-12-06T10:55:35+00:00",
+     "category": "Other"
+    },
+    {
      "title": "Management Trainee (Legal) Vacancy At Export Import Bank Of India",
      "excerpt": "",
      "link": "https://www.livelaw.in/job-updates/management-trainee-legal-vacancy-at-export-import-bank-of-india-561382",
@@ -287,14 +295,6 @@
      "source": "LiveLaw",
      "date": "2026-12-06T03:16:48+00:00",
      "category": "Other"
-    },
-    {
-     "title": "RGNUL To Organise 2nd National Corporate Liquidation Process Competition",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/lawschool/competitions/rgnul-to-organise-2nd-national-corporate-liquidation-process-competition-561378",
-     "source": "LiveLaw",
-     "date": "2026-12-06T02:57:28+00:00",
-     "category": "Other"
     }
    ]
   }
@@ -313,7 +313,7 @@
   {
    "source": "Verdictum",
    "ok": true,
-   "items": 29
+   "items": 27
   },
   {
    "source": "LawTrend",
