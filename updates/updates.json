@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:52:31.776179+00:00",
+ "generated": "2026-12-19T23:09:00.525093+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -82,14 +82,6 @@
      "category": "High Courts"
     },
     {
-     "title": "ED forced me to sign statement on PA Mohammad Riyas: Witness in CMRL-Exalogic case tells Kerala High Court",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/ed-forced-me-to-sign-statement-on-pa-mohammad-riyas-witness-in-cmrl-exalogic-case-tells-kerala-high-court",
-     "source": "Bar & Bench",
-     "date": "2026-12-19T14:39:23+00:00",
-     "category": "High Courts"
-    },
-    {
      "title": "Deliberately Hitting Person With Vehicle Not Automatically Murder: J&K&L High Court Converts S.302 Conviction To Culpable Homicide",
      "excerpt": "",
      "link": "https://www.livelaw.in/high-court/jammu-kashmir/deliberately-hitting-person-with-vehicle-not-automatically-murder-jkl-high-court-converts-302-rpc-conviction-to-culpable-homicide-563333",
@@ -135,6 +127,14 @@
      "link": "https://www.livelaw.in/high-court/calcutta-high-court/decades-of-residence-on-railway-land-cannot-justify-unauthorised-occupation-calcutta-high-court-dismisses-residents-plea-563346",
      "source": "LiveLaw",
      "date": "2026-12-19T10:26:01+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Unmarried Daughter Can't Be Denied Family Pension Due To Objections From Siblings: Tripura High Court",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/tripura-high-court/unmarried-daughter-cant-be-denied-family-pension-due-to-objections-from-siblings-tripura-high-court-563353",
+     "source": "LiveLaw",
+     "date": "2026-12-19T09:40:56+00:00",
      "category": "High Courts"
     }
    ]
@@ -254,14 +254,6 @@
    "name": "Other",
    "items": [
     {
-     "title": "Bikanervala has no monopoly over words ‘Bikaner’ and ‘Vala’ but rivals can't use similar packaging: Delhi court",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/litigation/bikanervala-has-no-monopoly-over-words-bikaner-and-vala-but-rivals-cant-use-similar-packaging-delhi-court",
-     "source": "Bar & Bench",
-     "date": "2026-12-19T16:36:05+00:00",
-     "category": "Other"
-    },
-    {
      "title": "Deputy Manager (Legal) Vacancy At NLC India Limited (NLCIL)",
      "excerpt": "",
      "link": "https://www.verdictum.in/job-updates/nlc-india-limited-1628097",
@@ -316,6 +308,14 @@
      "source": "LiveLaw",
      "date": "2026-12-19T11:24:17+00:00",
      "category": "Other"
+    },
+    {
+     "title": "Cybercrime Meets Intellectual Property: Can Budapest Convention Safeguard Trade Secrets And Copyright?",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/lawschool/articles/cybercrime-meets-intellectual-property-budapest-convention-safeguard-trade-secrets-copyright-563211",
+     "source": "LiveLaw",
+     "date": "2026-12-19T09:30:25+00:00",
+     "category": "Other"
     }
    ]
   }
@@ -329,7 +329,7 @@
   {
    "source": "Bar & Bench",
    "ok": true,
-   "items": 2
+   "items": 0
   },
   {
    "source": "Verdictum",
@@ -343,8 +343,8 @@
   },
   {
    "source": "Indian Kanoon (Supreme Court judgments)",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 20
   },
   {
    "source": "PIB (Government of India)",
