@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:37:42.020825+00:00",
+ "generated": "2026-12-20T20:08:53.740382+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -173,14 +173,6 @@
      "source": "Verdictum",
      "date": "2026-12-19T05:10:37+00:00",
      "category": "Legislation"
-    },
-    {
-     "title": "Power To Amend Law Cannot Be Converted Into Power To Annul Judicial Decisions: Supreme Court Strikes Down Validation Act, 2009 On Levy Sugar Price",
-     "excerpt": "Striking down Essential Commodities (Amendment and Validation) Act, 2009 provisions, the Court held that bald legislative declaration nullifying judgment without curing defect is impermissible legislative overruling.",
-     "link": "https://www.verdictum.in/supreme-court/ms-bajaj-hindusthan-limited-v-union-of-india-essential-commodities-amendment-and-validation-act-2009-struck-down-1628038",
-     "source": "Verdictum",
-     "date": "2026-12-18T13:30:47+00:00",
-     "category": "Legislation"
     }
    ]
   },
@@ -286,6 +278,14 @@
    "name": "Other",
    "items": [
     {
+     "title": "Legal Officer (Contractual) Vacancy At Amravati Divisional Commissioner Office",
+     "excerpt": "",
+     "link": "https://www.verdictum.in/job-updates/amravati-divisional-commissioner-office-1628102",
+     "source": "Verdictum",
+     "date": "2026-12-20T15:00:15+00:00",
+     "category": "Other"
+    },
+    {
      "title": "When Digital Evidence Becomes Resource Problem",
      "excerpt": "",
      "link": "https://www.livelaw.in/lawschool/articles/digital-evidence-becomes-resource-problem-563240",
@@ -340,14 +340,6 @@
      "source": "LiveLaw",
      "date": "2026-12-20T06:00:30+00:00",
      "category": "Other"
-    },
-    {
-     "title": "Team Member (Compliance) Vacancy At Kotak Mahindra Bank Limited",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/team-member-compliance-vacancy-at-kotak-mahindra-bank-limited-563417",
-     "source": "LiveLaw",
-     "date": "2026-12-20T05:56:23+00:00",
-     "category": "Other"
     }
    ]
   }
@@ -361,12 +353,12 @@
   {
    "source": "Bar & Bench",
    "ok": true,
-   "items": 2
+   "items": 0
   },
   {
    "source": "Verdictum",
    "ok": true,
-   "items": 30
+   "items": 27
   },
   {
    "source": "LawTrend",
