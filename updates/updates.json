@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:57:58.969483+00:00",
+ "generated": "2026-12-22T02:12:10.361687+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -270,14 +270,6 @@
      "category": "Other"
     },
     {
-     "title": "Made video targeting Sonia Gandhi's book without reading it in full: Savarkar kin to Pune court",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/made-video-targeting-sonia-gandhis-book-without-reading-it-in-full-savarkar-kin-to-pune-court",
-     "source": "Bar & Bench",
-     "date": "2026-12-21T15:47:21+00:00",
-     "category": "Other"
-    },
-    {
      "title": "Why India Needs Law On Wrongful Incarceration",
      "excerpt": "",
      "link": "https://www.livelaw.in/articles/india-needs-law-wrongful-incarceration-563272",
@@ -286,27 +278,35 @@
      "category": "Other"
     },
     {
-     "title": "DPDP is not a paper tiger: A candid note to founders",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/columns/dpdp-is-not-a-paper-tiger-a-candid-note-to-founders",
-     "source": "Bar & Bench",
-     "date": "2026-12-21T14:23:06+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "18th SILF Turf Cricket League: S&A Law Offices crowned champions; Trilegal clinch Plate Division title",
-     "excerpt": "",
-     "link": "https://www.barandbench.com/news/18th-silf-turf-cricket-league-sa-law-offices-crowned-champions-trilegal-clinch-plate-division-title",
-     "source": "Bar & Bench",
-     "date": "2026-12-21T14:05:03+00:00",
-     "category": "Other"
-    },
-    {
      "title": "CLAT 2027: When 104 Out Of 120 Is Not Enough, Who Has Failed Whom?",
      "excerpt": "",
      "link": "https://www.livelaw.in/articles/clat2027-563553",
      "source": "LiveLaw",
      "date": "2026-12-21T13:31:51+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "गलत पहचान के कारण मां-बेटे को 33 दिन तक अवैध हिरासत में रखा, गुवाहाटी हाईकोर्ट ने दिया 2 लाख रुपये मुआवजा देने का आदेश",
+     "excerpt": "गुवाहाटी हाईकोर्ट ने गलत पहचान के कारण 33 दिनों तक अवैध हिरासत में रखे गए एक महिला और उसके बेटे को 2 लाख रुपये मुआवजा देने का निर्देश असम सरकार को दिया है। सीमा पुलिस ने दोनों को विदेशी नागरिक घोषित किए गए दो अन्य…",
+     "link": "https://lawtrend.in/gauhati-high-court-illegal-detention-compensation-mistaken-identity/?utm_source=rss&utm_medium=rss&utm_campaign=gauhati-high-court-illegal-detention-compensation-mistaken-identity",
+     "source": "LawTrend",
+     "date": "2026-12-21T12:54:20+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "तीखी बहस की बात स्वीकार करना कदाचार के आरोपों को स्वीकार करना नहीं: इलाहाबाद हाईकोर्ट ने बैंक अधिकारी की बहाली का दिया आदेश",
+     "excerpt": "इलाहाबाद हाईकोर्ट ने कहा है कि किसी कर्मचारी द्वारा वरिष्ठ अधिकारियों के साथ तीखी बहस होने की बात स्वीकार करना और उसके लिए खेद व्यक्त करना, उस घटना से संबंधित कदाचार के आरोपों को स्वीकार करना नहीं माना जा सकता। ऐसे…",
+     "link": "https://lawtrend.in/allahabad-high-court-heated-exchange-misconduct-bank-reinstatement/?utm_source=rss&utm_medium=rss&utm_campaign=allahabad-high-court-heated-exchange-misconduct-bank-reinstatement",
+     "source": "LawTrend",
+     "date": "2026-12-21T12:43:21+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "राष्ट्रपति ने जस्टिस अश्वनी कुमार मिश्रा और ASG के.एम. नटराज को सुप्रीम कोर्ट का जज नियुक्त किया, कल लेंगे शपथ",
+     "excerpt": "नई दिल्ली: राष्ट्रपति ने पंजाब एवं हरियाणा हाईकोर्ट के मुख्य न्यायाधीश जस्टिस अश्वनी कुमार मिश्रा और वरिष्ठ अधिवक्ता एवं भारत के अतिरिक्त सॉलिसिटर जनरल (ASG) के.एम. नटराज को सुप्रीम कोर्ट का जज नियुक्त किया है। केंद्रीय…",
+     "link": "https://lawtrend.in/ashwani-mishra-km-nataraj-supreme-court-judges-appointment/?utm_source=rss&utm_medium=rss&utm_campaign=ashwani-mishra-km-nataraj-supreme-court-judges-appointment",
+     "source": "LawTrend",
+     "date": "2026-12-21T12:31:52+00:00",
      "category": "Other"
     }
    ]
@@ -321,7 +321,7 @@
   {
    "source": "Bar & Bench",
    "ok": true,
-   "items": 4
+   "items": 0
   },
   {
    "source": "Verdictum",
