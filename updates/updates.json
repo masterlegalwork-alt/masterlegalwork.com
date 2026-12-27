@@ -1,9 +1,17 @@
 {
- "generated": "2026-12-27T05:56:21.813006+00:00",
+ "generated": "2026-12-27T15:25:00.149196+00:00",
  "categories": [
   {
    "name": "Supreme Court",
    "items": [
+    {
+     "title": "Former Supreme Court Judge Justice Pankaj Mithal Appointed Uttar Pradesh Lokayukta",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/justice-pankaj-mithal-appointed-uttar-pradesh-lokayukta-564160",
+     "source": "LiveLaw",
+     "date": "2026-12-27T06:52:19+00:00",
+     "category": "Supreme Court"
+    },
     {
      "title": "100 Important Supreme Court Judgments Of 2026 - Part II [26-50]",
      "excerpt": "",
@@ -27,14 +35,6 @@
      "source": "LiveLaw",
      "date": "2026-12-26T07:40:43+00:00",
      "category": "Supreme Court"
-    },
-    {
-     "title": "Supreme Court's 2026 Rulings On Compensation For Illegal Detention, Custodial Death",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/top-stories/supreme-courts-2026-rulings-on-compensation-for-illegal-detention-custodial-death-564073",
-     "source": "LiveLaw",
-     "date": "2026-12-25T14:15:09+00:00",
-     "category": "Supreme Court"
     }
    ]
   },
@@ -42,67 +42,67 @@
    "name": "High Courts",
    "items": [
     {
-     "title": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/calcutta-high-court/rubel-sheikh-encounter-death-plea-in-calcutta-high-court-seeks-fir-against-police-officers-independent-probe-564159",
-     "source": "LiveLaw",
-     "date": "2026-12-27T05:18:18+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Non-Payment Of Rent Alone Doesn't Make Enemy Property Occupant \"Unauthorised\": Delhi High Court",
-     "excerpt": "The Court also held that eviction cannot rest substantially on a ground missing from the show cause notice.",
-     "link": "https://www.verdictum.in/delhi-high-court/aslam-parvez-v-custodian-of-enemy-property-for-india-enemy-property-occupant-illegal-1628484",
+     "title": "Calcutta High Court Uses AI To Map Witnesses’ Homes & Illustrate Crime Scene; Upholds Murder Convictions",
+     "excerpt": "The Court said the AI sketch helped explain why four witnesses were naturally present at the scene but was not decisive.",
+     "link": "https://www.verdictum.in/calcutta-high-court/rafiqul-alam-rafiqul-sk-ors-v-the-state-of-west-bengal-2026chc-as2288-db-1628522",
      "source": "Verdictum",
-     "date": "2026-12-27T04:30:56+00:00",
+     "date": "2026-12-27T13:30:40+00:00",
      "category": "High Courts"
     },
     {
-     "title": "Labelling Motherhood \"Sacred\" Gift To Be \"Cherished\" Reflects Deep-Rooted \"Patriarchal Mindset\": Bombay High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-labelling-motherhood-sacred-gift-cherished-reflects-deep-rooted-patriarchal-mindset-564137",
-     "source": "LiveLaw",
-     "date": "2026-12-26T14:56:19+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Continuity Of Service For Terminal Benefits Can't Go Beyond Date Of Dismissal When Dismissal Is Modified Into Compulsory Retirement : Madras High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-continuity-of-service-for-terminal-benefits-cant-go-beyond-date-of-dismissal-when-dismissal-is-modified-into-compulsory-retirement-564094",
-     "source": "LiveLaw",
-     "date": "2026-12-26T14:19:48+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Termination Of Development Officer For Failure To Achieve Prescribed Targets Not A Penalty; Pension Benefits Can't Be Denied: Madras High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/madras-high-court/termination-of-development-officer-for-failure-to-achieve-prescribed-targets-not-a-penalty-pension-benefits-cant-be-denied-madras-high-court-564091",
-     "source": "LiveLaw",
-     "date": "2026-12-26T14:19:27+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Delhi Gymkhana Club Amenable To Writ Jurisdiction After Central Govt Takeover: High Court",
-     "excerpt": "The Court held that ending memberships for a single delayed payment of ₹2,666 and ₹25,000 during the pandemic would be gravely prejudicial, and ordered restoration on payment of 6% interest.",
-     "link": "https://www.verdictum.in/delhi-high-court/2026-dhc-11846-ambika-kapur-v-union-of-india-1628482",
+     "title": "Clever Drafting To Evade SARFAESI Bar Impermissible: Calcutta High Court Dismisses \"Collusive\" Suit That Suppressed Pending DRT Proceedings",
+     "excerpt": "The Court held that a decree for specific performance ignoring the bank's subsisting security interest would impede recovery, and that the plaintiffs had concealed their own Section 17 application.",
+     "link": "https://www.verdictum.in/calcutta-high-court/2026-chc-as-50991-d-sri-nani-gopal-roy-v-smt-shanti-devi-mittal-1628523",
      "source": "Verdictum",
-     "date": "2026-12-26T13:50:03+00:00",
+     "date": "2026-12-27T12:00:00+00:00",
      "category": "High Courts"
     },
     {
-     "title": "Calcutta High Court Uses AI To Reconstruct Crime Scene, Upholds Life Sentences Of Nine Men In 2001 Murder Case",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142",
-     "source": "LiveLaw",
-     "date": "2026-12-26T13:17:41+00:00",
+     "title": "Cheque Issued to Refund Money Paid for Government Job Not Legally Enforceable Debt: Punjab & Haryana High Court",
+     "excerpt": "The Punjab and Haryana High Court has held that a cheque issued to return money paid for securing a government job cannot be said to be in discharge of a legally enforceable debt, as the contract between the parties is…",
+     "link": "https://lawtrend.in/cheque-refund-money-government-job-not-enforceable-debt-punjab-haryana-high-court/?utm_source=rss&utm_medium=rss&utm_campaign=cheque-refund-money-government-job-not-enforceable-debt-punjab-haryana-high-court",
+     "source": "LawTrend",
+     "date": "2026-12-27T10:41:31+00:00",
      "category": "High Courts"
     },
     {
-     "title": "2002 Medical Ethics Regulations Still In Force Till New Rules Are Framed: Delhi High Court Upholds 6-Month Probe Order In Liposuction Death",
-     "excerpt": "The Court acting on mother's complaint following her daughter's liposuction death, held that 2002 Ethics Regulations are still in force; imposed costs on NMC for delay.",
-     "link": "https://www.verdictum.in/delhi-high-court/national-medical-commission-v-ranjakam-indra-visvanathan-liposuction-death-mother-pillar-to-post-1628481",
+     "title": "Bombay High Court Issues Notice To WhatsApp Over Suspension Of Account Of Advocate",
+     "excerpt": "The aggrieved litigant approached the Bombay High Court claiming that his WhatsApp account had been disabled.",
+     "link": "https://www.verdictum.in/bombay-high-court/adv-kamal-lakhmichand-satuja-v-the-union-of-india-notice-whatsapp-account-suspension-1628496",
      "source": "Verdictum",
-     "date": "2026-12-26T13:10:46+00:00",
+     "date": "2026-12-27T10:30:06+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "OBC Candidate Who Has Not Availed Quota Benefit Cannot Be Denied Migration To Unreserved Seat On Merit: Allahabad High Court",
+     "excerpt": "Court makes prima facie observation in favour of an OBC candidate who scored more than the last selected unreserved candidate without availing reservation benefits.",
+     "link": "https://www.livelaw.in/high-court/allahabad-high-court/obc-candidate-quota-benefit-migration-unreserved-seat-allahabad-hc-564163",
+     "source": "LiveLaw",
+     "date": "2026-12-27T10:28:37+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Magistrates Can’t Take Cognizance of Cheque Bounce Cases by Affixing Rubber Stamp Seal: Kerala High Court",
+     "excerpt": "The Kerala High Court has held that Magistrates cannot take cognizance of cheque bounce complaints by merely affixing a seal, and that even a brief order must show compliance with the statutory timelines. Justice C.…",
+     "link": "https://lawtrend.in/kerala-high-court-cheque-bounce-cognizance-rubber-stamp-seal/?utm_source=rss&utm_medium=rss&utm_campaign=kerala-high-court-cheque-bounce-cognizance-rubber-stamp-seal",
+     "source": "LawTrend",
+     "date": "2026-12-27T09:33:47+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Allahabad High Court Calls For Mechanism For Automatic Deletion Of Names Of Deceased, Elevated & Senior Advocates From Cause Lists",
+     "excerpt": "Court directs automatic issuance of notices to litigants to engage new counsel when their advocate dies, is elevated or designated Senior Advocate.",
+     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-deceased-elevated-senior-advocates-cause-list-564162",
+     "source": "LiveLaw",
+     "date": "2026-12-27T09:20:20+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Concealing Another FIR In Affidavit Disentitles Accused To Anticipatory Bail: Delhi High Court",
+     "excerpt": "The Court said the accused's refusal to share passwords of seized iOS devices and her evasive replies made the request for custodial interrogation justified.",
+     "link": "https://www.verdictum.in/delhi-high-court/2026-dhc-11564-alka-braunia-v-state-1628495",
+     "source": "Verdictum",
+     "date": "2026-12-27T09:00:38+00:00",
      "category": "High Courts"
     }
    ]
@@ -110,6 +110,14 @@
   {
    "name": "Legislation",
    "items": [
+    {
+     "title": "धारा 498A IPC या धारा 85 BNS के झूठे मुकदमे में फंसे हैं? गुस्से से नहीं, तारीखों और सबूतों से लड़ें",
+     "excerpt": "फोन की घंटी बजती है। पुलिस थाने से कॉल आया है। आपकी पत्नी ने शिकायत दर्ज कराई है। शिकायत में आपके साथ आपके माता-पिता और दूसरे शहर में रहने वाली आपकी बहन का नाम भी शामिल है। ऐसी स्थिति में अधिकांश परिवार तीन गलतियां करते…",
+     "link": "https://lawtrend.in/false-498a-ipc-section-85-bns-defence/?utm_source=rss&utm_medium=rss&utm_campaign=false-498a-ipc-section-85-bns-defence",
+     "source": "LawTrend",
+     "date": "2026-12-27T05:59:44+00:00",
+     "category": "Legislation"
+    },
     {
      "title": "False 498A IPC / Section 85 BNS Case? Fight It With Dates, Not Anger",
      "excerpt": "The phone rings. It is the police station. Your wife has filed a complaint, and the names on it include your mother, your father and a sister who lives in another city. What most families do next is panic, abuse and…",
@@ -141,14 +149,6 @@
      "source": "Verdictum",
      "date": "2026-12-26T07:10:57+00:00",
      "category": "Legislation"
-    },
-    {
-     "title": "Can a Daughter Claim a Share in Ancestral Property? What Indian Law Says",
-     "excerpt": "In almost every family dispute over land that reaches a lawyer’s chamber, someone repeats one of a few familiar lines. She is married now, so she has no share. The father died before 2005, so the amendment doesn’t help…",
-     "link": "https://lawtrend.in/can-a-daughter-claim-a-share-in-ancestral-property-what-indian-law-says/?utm_source=rss&utm_medium=rss&utm_campaign=can-a-daughter-claim-a-share-in-ancestral-property-what-indian-law-says",
-     "source": "LawTrend",
-     "date": "2026-12-26T05:43:34+00:00",
-     "category": "Legislation"
     }
    ]
   },
@@ -169,19 +169,43 @@
    "name": "Criminal",
    "items": [
     {
+     "title": "Calcutta High Court Uses AI To Map Witnesses’ Homes & Illustrate Crime Scene; Upholds Murder Convictions",
+     "excerpt": "The Court said the AI sketch helped explain why four witnesses were naturally present at the scene but was not decisive.",
+     "link": "https://www.verdictum.in/calcutta-high-court/rafiqul-alam-rafiqul-sk-ors-v-the-state-of-west-bengal-2026chc-as2288-db-1628522",
+     "source": "Verdictum",
+     "date": "2026-12-27T13:30:40+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "Concealing Another FIR In Affidavit Disentitles Accused To Anticipatory Bail: Delhi High Court",
+     "excerpt": "The Court said the accused's refusal to share passwords of seized iOS devices and her evasive replies made the request for custodial interrogation justified.",
+     "link": "https://www.verdictum.in/delhi-high-court/2026-dhc-11564-alka-braunia-v-state-1628495",
+     "source": "Verdictum",
+     "date": "2026-12-27T09:00:38+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "1999 Land Fraud Case | Allahabad High Court Rejects Anticipatory Bail Plea Of Former IPS Officer Amitabh Thakur",
+     "excerpt": "Police told the Court that attempts to arrest Thakur had been made by visiting his residence 14 times.",
+     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-amitabh-thakur-anticipatory-bail-1999-land-fraud-case-564161",
+     "source": "LiveLaw",
+     "date": "2026-12-27T08:37:47+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "Acquisition Proceedings Lapse If Award Not Passed Within Two Years Of Section 6 Declaration: J&K&L High Court Quashes 2015 Award",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/jammu-kashmir/acquisition-proceedings-lapse-if-award-not-passed-within-two-years-of-section-6-declaration-jkl-high-court-quashes-2015-award-for-highway-land-564087",
+     "source": "LiveLaw",
+     "date": "2026-12-27T08:35:13+00:00",
+     "category": "Criminal"
+    },
+    {
      "title": "Rubel Sheikh 'Encounter' Death: Plea In Calcutta High Court Seeks FIR Against Cops, Independent Probe",
      "excerpt": "",
      "link": "https://www.livelaw.in/high-court/calcutta-high-court/rubel-sheikh-encounter-death-plea-in-calcutta-high-court-seeks-fir-against-police-officers-independent-probe-564159",
      "source": "LiveLaw",
      "date": "2026-12-27T05:18:18+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "'Muslim Commissioner' Remark Against Ex-CEC SY Quraishi: Delhi Court Refuses To Order FIR Against BJP MP Nishikant Dubey",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/news-updates/delhi-court-dismisses-harsh-manders-plea-seeking-fir-against-bjp-mp-nishikant-dubey-over-remarks-on-former-cec-sy-quraishi-564037",
-     "source": "LiveLaw",
-     "date": "2026-12-27T03:03:44+00:00",
      "category": "Criminal"
     },
     {
@@ -207,36 +231,52 @@
      "source": "LawTrend",
      "date": "2026-12-26T09:56:22+00:00",
      "category": "Criminal"
-    },
-    {
-     "title": "Concealing Another FIR in Bail Affidavit Should in Itself Disentitle Accused to Anticipatory Bail: Delhi High Court",
-     "excerpt": "The Delhi High Court has refused anticipatory bail to a photo studio owner accused of cheating modelling aspirants, observing that her concealment of another FIR in her affidavit should by itself disentitle her to the…",
-     "link": "https://lawtrend.in/concealing-fir-bail-affidavit-anticipatory-bail-delhi-high-court/?utm_source=rss&utm_medium=rss&utm_campaign=concealing-fir-bail-affidavit-anticipatory-bail-delhi-high-court",
-     "source": "LawTrend",
-     "date": "2026-12-26T09:55:21+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "FIR Or Chargesheet Cannot Immunise Illegal Order U/S 175(3) BNSS From Judicial Scrutiny: Allahabad High Court",
-     "excerpt": "The Court quashed FIR and entire proceedings after finding that Magistrate had ordered registration without discharging his statutory obligation.",
-     "link": "https://www.verdictum.in/allahabad-high-court/dr-yash-agarwal-v-state-of-up-fir-chargesheet-illegal-order-1628475",
-     "source": "Verdictum",
-     "date": "2026-12-26T09:10:15+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "Armed Forces Tribunal Denies Bail To IAF Squadron Leader Convicted For Disobeying Orders During Operation Sindoor",
-     "excerpt": "The AFT prima facie observed that the officer did not follow orders to relocate his squadron's assets when the location was under attack.",
-     "link": "https://www.livelaw.in/news-updates/armed-forces-tribunal-denies-bail-to-iaf-squadron-leader-convicted-for-disobeying-orders-during-operation-sindoor-564117",
-     "source": "LiveLaw",
-     "date": "2026-12-26T07:57:06+00:00",
-     "category": "Criminal"
     }
    ]
   },
   {
    "name": "Other",
    "items": [
+    {
+     "title": "Apprentice (Law Executive) Vacancy At NHPC Limited",
+     "excerpt": "",
+     "link": "https://www.verdictum.in/job-updates/nhpc-limited-1628487",
+     "source": "Verdictum",
+     "date": "2026-12-27T15:00:09+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Who Governs Outer Space? Law Beyond Territorial Sovereignty",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/articles/who-governs-outer-space-law-beyond-territorial-sovereignty-564151",
+     "source": "LiveLaw",
+     "date": "2026-12-27T14:30:28+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "सरकारी नौकरी के लिए दिए पैसे लौटाने को जारी चेक कानूनी रूप से वसूली योग्य कर्ज नहीं: पंजाब एंड हरियाणा हाईकोर्ट",
+     "excerpt": "सरकारी नौकरी लगवाने के नाम पर लिए गए पैसे लौटाने के लिए चेक दिया गया और वह बाउंस हो गया। ऐसे मामले में पंजाब एंड हरियाणा हाईकोर्ट ने कहा है कि यह चेक कानूनी रूप से वसूली योग्य कर्ज चुकाने के लिए जारी किया गया नहीं माना…",
+     "link": "https://lawtrend.in/sarkari-naukri-paise-wapsi-cheque-bounce-punjab-haryana-high-court/?utm_source=rss&utm_medium=rss&utm_campaign=sarkari-naukri-paise-wapsi-cheque-bounce-punjab-haryana-high-court",
+     "source": "LawTrend",
+     "date": "2026-12-27T10:43:12+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "रबर स्टैंप की सील लगाकर चेक बाउंस मामलों में संज्ञान नहीं ले सकते मजिस्ट्रेट: केरल हाईकोर्ट",
+     "excerpt": "चेक बाउंस की शिकायत पर सिर्फ सील लगाकर संज्ञान लेना कानूनन मान्य नहीं है। केरल हाईकोर्ट ने यह व्यवस्था देते हुए कहा कि संज्ञान का आदेश भले ही संक्षिप्त हो, उसमें कानून की तय समय-सीमा के पालन का उल्लेख होना चाहिए। जस्टिस…",
+     "link": "https://lawtrend.in/kerala-high-court-cheque-bounce-rubber-stamp-cognizance-hindi/?utm_source=rss&utm_medium=rss&utm_campaign=kerala-high-court-cheque-bounce-rubber-stamp-cognizance-hindi",
+     "source": "LawTrend",
+     "date": "2026-12-27T09:35:57+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Who Owns Ocean's DNA? Intellectual Property And Equitable Benefit-Sharing Under BBNJ Agreement",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/lawschool/articles/intellectual-property-equitable-benefit-sharing-bbnj-agreement-564150",
+     "source": "LiveLaw",
+     "date": "2026-12-27T09:30:21+00:00",
+     "category": "Other"
+    },
     {
      "title": "From Clean Power To Credit Reversal: Who Really Pays When GST Treats Captive Solar As Sale?",
      "excerpt": "",
@@ -260,46 +300,6 @@
      "source": "LiveLaw",
      "date": "2026-12-27T03:12:27+00:00",
      "category": "Other"
-    },
-    {
-     "title": "Law Officer Vacancy At Bureau of Civil Aviation Security",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/law-officer-vacancy-at-bureau-of-civil-aviation-security-564155",
-     "source": "LiveLaw",
-     "date": "2026-12-27T03:10:15+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "Professor-Cum-Dean And Assistant Professor Vacancy At The India International Institute Of Democracy And Election Management (IIIDEM)",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/professor-cum-dean-and-assistant-professor-vacancy-at-the-india-international-institute-of-democracy-and-election-management-iiidem-564154",
-     "source": "LiveLaw",
-     "date": "2026-12-27T03:09:08+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "सुप्रीम कोर्ट के पूर्व न्यायाधीश जस्टिस पंकज मिथल बने उत्तर प्रदेश के नए लोक आयुक्त",
-     "excerpt": "लखनऊ: उत्तर प्रदेश को नया लोक आयुक्त मिल गया है। राज्यपाल ने सुप्रीम कोर्ट के सेवानिवृत्त न्यायाधीश न्यायमूर्ति पंकज मिथल को उत्तर प्रदेश का लोक आयुक्त नियुक्त किया है। शनिवार, 26 दिसंबर 2026 को सतर्कता अनुभाग-4 द्वारा…",
-     "link": "https://lawtrend.in/%e0%a4%b8%e0%a5%81%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a5%80%e0%a4%ae-%e0%a4%95%e0%a5%8b%e0%a4%b0%e0%a5%8d%e0%a4%9f-%e0%a4%95%e0%a5%87-%e0%a4%aa%e0%a5%82%e0%a4%b0%e0%a5%8d%e0%a4%b5-%e0%a4%a8%e0%a5%8d/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25b8%25e0%25a5%2581%25e0%25a4%25aa%25e0%25a5%258d%25e0%25a4%25b0%25e0%25a5%2580%25e0%25a4%25ae-%25e0%25a4%2595%25e0%25a5%258b%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%259f-%25e0%25a4%2595%25e0%25a5%2587-%25e0%25a4%25aa%25e0%25a5%2582%25e0%25a4%25b0%25e0%25a5%258d%25e0%25a4%25b5-%25e0%25a4%25a8%25e0%25a5%258d",
-     "source": "LawTrend",
-     "date": "2026-12-26T16:13:12+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "यूपी के वकीलों को बड़ा तोहफा: अब परिवार समेत कैशलेस इलाज, सरकार उठाएगी प्रीमियम का खर्च",
-     "excerpt": "लखनऊ: उत्तर प्रदेश के अधिवक्ताओं की वर्षों पुरानी मांग आखिरकार रंग लाई है। योगी सरकार ने प्रदेश के सक्रिय अधिवक्ताओं और उनके परिवार के सदस्यों को कैशलेस चिकित्सा सुविधा देने का ऐतिहासिक फैसला लिया है। अब वकील और उनके…",
-     "link": "https://lawtrend.in/%e0%a4%af%e0%a5%82%e0%a4%aa%e0%a5%80-%e0%a4%95%e0%a5%87-%e0%a4%b5%e0%a4%95%e0%a5%80%e0%a4%b2%e0%a5%8b%e0%a4%82-%e0%a4%95%e0%a5%8b-%e0%a4%ac%e0%a4%a1%e0%a4%bc%e0%a4%be-%e0%a4%a4%e0%a5%8b%e0%a4%b9/?utm_source=rss&utm_medium=rss&utm_campaign=%25e0%25a4%25af%25e0%25a5%2582%25e0%25a4%25aa%25e0%25a5%2580-%25e0%25a4%2595%25e0%25a5%2587-%25e0%25a4%25b5%25e0%25a4%2595%25e0%25a5%2580%25e0%25a4%25b2%25e0%25a5%258b%25e0%25a4%2582-%25e0%25a4%2595%25e0%25a5%258b-%25e0%25a4%25ac%25e0%25a4%25a1%25e0%25a4%25bc%25e0%25a4%25be-%25e0%25a4%25a4%25e0%25a5%258b%25e0%25a4%25b9",
-     "source": "LawTrend",
-     "date": "2026-12-26T16:08:44+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "#TheLawChallenge : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-564153",
-     "source": "LiveLaw",
-     "date": "2026-12-26T16:04:37+00:00",
-     "category": "Other"
     }
    ]
   }
@@ -308,7 +308,7 @@
   {
    "source": "LiveLaw",
    "ok": true,
-   "items": 58
+   "items": 43
   },
   {
    "source": "Bar & Bench",
