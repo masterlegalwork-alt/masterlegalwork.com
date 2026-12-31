@@ -1,23 +1,39 @@
 {
- "generated": "2026-12-30T22:13:59.962155+00:00",
+ "generated": "2026-12-31T06:41:40.749685+00:00",
  "categories": [
   {
    "name": "Supreme Court",
    "items": [
+    {
+     "title": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
+     "excerpt": "CEC Gyanesh Kumar will be an ex-officio member of the Commission.",
+     "link": "https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:19:19+00:00",
+     "category": "Supreme Court"
+    },
+    {
+     "title": "Another Year, No Death Penalty Confirmed By Supreme Court",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/another-year-no-death-penalty-confirmed-by-supreme-court-2026-564461",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:04:09+00:00",
+     "category": "Supreme Court"
+    },
+    {
+     "title": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458",
+     "source": "LiveLaw",
+     "date": "2026-12-31T05:35:12+00:00",
+     "category": "Supreme Court"
+    },
     {
      "title": "Centre Constitutes Delimitation Commission; Retired Supreme Court Judge Justice Satish Chandra Sharma to Chair",
      "excerpt": "New Delhi: The Central Government has constituted the Delimitation Commission under the Delimitation Act, 2026. Retired Supreme Court Judge Justice Satish Chandra Sharma will chair the Commission, which has been given a…",
      "link": "https://lawtrend.in/centre-constitutes-delimitation-commission-retired-supreme-court-judge-justice-satish-chandra-sharma-to-chair/",
      "source": "LawTrend",
      "date": "2026-12-30T21:49:36+00:00",
-     "category": "Supreme Court"
-    },
-    {
-     "title": "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/top-stories/centre-appoints-ex-sc-judge-satish-chandra-sharma-as-chairperson-of-delimitation-commission-564443",
-     "source": "LiveLaw",
-     "date": "2026-12-30T19:27:22+00:00",
      "category": "Supreme Court"
     },
     {
@@ -51,22 +67,6 @@
      "source": "LiveLaw",
      "date": "2026-12-30T08:00:45+00:00",
      "category": "Supreme Court"
-    },
-    {
-     "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392",
-     "source": "LiveLaw",
-     "date": "2026-12-30T07:41:13+00:00",
-     "category": "Supreme Court"
-    },
-    {
-     "title": "Judge-In-The-Loop Mandatory: Delhi High Court Sets Aside Commercial Court Judgment Citing Unverified Use Of AI",
-     "excerpt": "The Court found the trial judge had cited the same Supreme Court judgment for contrary propositions. It also held that awarding the full cost of 640 tickets as loss of profits was unsustainable.",
-     "link": "https://www.verdictum.in/delhi-high-court/2026-dhc-11912-db-snv-aviation-v-abs-tour-and-travels-1628715",
-     "source": "Verdictum",
-     "date": "2026-12-30T05:10:29+00:00",
-     "category": "Supreme Court"
     }
    ]
   },
@@ -74,67 +74,67 @@
    "name": "High Courts",
    "items": [
     {
-     "title": "Filing Second Habeas Corpus Plea On Grounds Available During First Petition An Abuse Of Process: Allahabad High Court Imposes ₹20K Costs",
-     "excerpt": "The Court said a second plea may be entertained in rare cases involving changed circumstances or a fresh detention order.",
-     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-second-habeas-corpus-plea-abuse-process-rs20k-costs-564442",
-     "source": "LiveLaw",
-     "date": "2026-12-30T17:55:50+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-plea-caveat-mechanism-criminal-cases-564441",
-     "source": "LiveLaw",
-     "date": "2026-12-30T16:34:03+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "J&K&L High Court Issues Notice On Plea Challenging LG's Power To Nominate MLAs Without Cabinet Advice",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/jammu-kashmir/jkl-high-court-issues-notice-on-nc-plea-challenging-lgs-power-to-nominate-mlas-without-cabinet-aid-and-advice-564440",
-     "source": "LiveLaw",
-     "date": "2026-12-30T16:20:46+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "District Magistrates Must Upload Reasoned Decisions Rejecting Farmer Accident Scheme Claims On Official Websites: Allahabad High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-dms-upload-reasoned-decisions-farmer-accident-scheme-564439",
-     "source": "LiveLaw",
-     "date": "2026-12-30T16:15:30+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Mere Expectation Of Higher Bid In Subsequent Auction No Ground To Reject Highest Bid Above Reserve Price: Allahabad High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-highest-bid-above-reserve-price-subsequent-auction-564436",
-     "source": "LiveLaw",
-     "date": "2026-12-30T15:51:22+00:00",
-     "category": "High Courts"
-    },
-    {
-     "title": "Elected Representative Must Remain Open To Public Scrutiny: Gujarat HC Quashes FIR Over WhatsApp Post On 'Pathetic' Roads",
-     "excerpt": "The Court quashed the FIR filed by a Surat Municipal Corporator against a citizen whose WhatsApp post warned that corporators' effigies would be burnt instead of Ravana's if roads were not repaired.",
-     "link": "https://www.verdictum.in/gujarat-high-court/2026-gujhc-81437-kaushik-nareshbhai-rana-v-state-of-gujarat-1628762",
+     "title": "Summons To Child Living Abroad Must Be Served Through Centre's Designated Authority: Kerala HC Sets Aside Ex Parte Senior Citizen Maintenance Order",
+     "excerpt": "The Court held that the Maintenance Tribunal erred in proceeding ex parte on service by affixture, and noted that a senior citizen must establish that he is \"unable to maintain himself\" under Section 9.",
+     "link": "https://www.verdictum.in/kerala-high-court/2026-ker-91297-xxxx-v-yyyy-1628802",
      "source": "Verdictum",
-     "date": "2026-12-30T15:30:55+00:00",
+     "date": "2026-12-31T06:34:59+00:00",
      "category": "High Courts"
     },
     {
-     "title": "Bar Association Endorsement Valid Proof Of Practice Of Deceased Advocate For Welfare Fund Claim: Allahabad High Court",
-     "excerpt": "The Allahabad High Court set aside order rejecting application for compensation under U.P. Advocates Welfare Fund Scheme.",
-     "link": "https://www.verdictum.in/allahabad-high-court/renu-mishra-v-uttar-pradesh-advocate-welfare-trustee-committee-2026ahc2574076-db-bar-association-practice-1628757",
-     "source": "Verdictum",
-     "date": "2026-12-30T15:00:02+00:00",
+     "title": "Oocyte 'Trafficking': Telangana High Court Grants Bail To Man Booked Based On Co-Accused's Confession, Cites No Specific Allegations",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-grants-bail-alleged-financier-sadhguru-healthcare-services-564452",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:31:03+00:00",
      "category": "High Courts"
     },
     {
-     "title": "Allahabad High Court Seeks Explanation From UP Officer For Naming Supreme Court Judges 'Bereft Of Honorifics' In Official Memo",
-     "excerpt": "In an electricity connection dispute, the Court also summoned a Noida Power Company officer over an \"atrociously long-winded\" order that it said was written to overawe the Court.",
-     "link": "https://www.verdictum.in/allahabad-high-court/explanation-up-officer-naming-supreme-court-judges-bereft-of-honorifics-official-memo-1628763",
+     "title": "100% Burn Injuries Not By Themselves A Ground To Discard Dying Declaration: Allahabad High Court Upholds Murder Conviction",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-100-percent-burns-dying-declaration-credibility-564462",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:10:37+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Gram Panchayat Has No Power To Dissolve Marriage, 'Panchayati Divorce' Non-Est In Law: Punjab & Haryana High Court Orders Probe Against Sarpanch",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-gram-panchayat-has-no-power-to-dissolve-marriage-panchayati-divorce-564453",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:00:59+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Public Importance Of Research Topic Does Not Justify Relaxing Time Limits Prescribed In Ph.D. Regulations: Delhi High Court",
+     "excerpt": "Noting that extensions granted to scholar on medical grounds and COVID-19 were concessions, not a right to further time, the Bench upheld AIIMS's cancellation of her registration.",
+     "link": "https://www.verdictum.in/delhi-high-court/debabani-bhattacharya-v-aiims-phd-scholar-regulation-thesis-1628797",
      "source": "Verdictum",
-     "date": "2026-12-30T14:30:48+00:00",
+     "date": "2026-12-31T06:00:43+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458",
+     "source": "LiveLaw",
+     "date": "2026-12-31T05:35:12+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "Notice To Proposed Accused U/s. 223 BNSS Can Only Be After Complainant & Witness Statements: Allahabad High Court",
+     "excerpt": "The Court rejected a complainant's plea seeking a direction to the Magistrate to issue notice to the proposed accused first, holding that the stage for such notice had not yet arrived.",
+     "link": "https://www.verdictum.in/allahabad-high-court/2026ahclko92599-ullas-raghuvanshi-v-state-of-up-1628795",
+     "source": "Verdictum",
+     "date": "2026-12-31T05:30:27+00:00",
+     "category": "High Courts"
+    },
+    {
+     "title": "NOC For Prayer Hall Can't Be Denied Solely Because People Of Other Faiths Live & Worship Nearby: Madras High Court",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-other-religion-existence-no-ground-reject-noc-prayer-hall-564454",
+     "source": "LiveLaw",
+     "date": "2026-12-31T05:30:26+00:00",
      "category": "High Courts"
     }
    ]
@@ -142,6 +142,14 @@
   {
    "name": "Legislation",
    "items": [
+    {
+     "title": "Notice To Proposed Accused U/s. 223 BNSS Can Only Be After Complainant & Witness Statements: Allahabad High Court",
+     "excerpt": "The Court rejected a complainant's plea seeking a direction to the Magistrate to issue notice to the proposed accused first, holding that the stage for such notice had not yet arrived.",
+     "link": "https://www.verdictum.in/allahabad-high-court/2026ahclko92599-ullas-raghuvanshi-v-state-of-up-1628795",
+     "source": "Verdictum",
+     "date": "2026-12-31T05:30:27+00:00",
+     "category": "Legislation"
+    },
     {
      "title": "Centre Constitutes Delimitation Commission; Retired Supreme Court Judge Justice Satish Chandra Sharma to Chair",
      "excerpt": "New Delhi: The Central Government has constituted the Delimitation Commission under the Delimitation Act, 2026. Retired Supreme Court Judge Justice Satish Chandra Sharma will chair the Commission, which has been given a…",
@@ -167,22 +175,6 @@
      "category": "Legislation"
     },
     {
-     "title": "District Collector Can Act As 'Appropriate Govt' Only After State Issues Land Acquisition Notification: AP High Court Full Bench",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/andhra-pradesh-high-court/ap-high-court-state-govt-issue-preliminary-land-acquisition-notification-564309",
-     "source": "LiveLaw",
-     "date": "2026-12-29T12:31:18+00:00",
-     "category": "Legislation"
-    },
-    {
-     "title": "S. 223 BNSS | Notice To Proposed Accused Required After Examination Of Complainant But Before Taking Cognizance: Allahabad High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/allahabad-high-court/section-223-bnss-magistrate-hear-proposed-accused-allahabad-hc-564348",
-     "source": "LiveLaw",
-     "date": "2026-12-29T11:46:15+00:00",
-     "category": "Legislation"
-    },
-    {
      "title": "Mere Non-Disclosure Of Criminal Case Ending In Acquittal Can’t Justify Employee Termination: Delhi High Court",
      "excerpt": "The Delhi High Court was considering a petition challenging the impugned order whereby the Petitioner was terminated under Rule 25(2) of the CISF Rules, 2001.",
      "link": "https://www.verdictum.in/delhi-high-court/esai-kumar-k-v-union-of-india-2026dhc11540-db-non-disclosure-criminal-case-acquittal-termination-1628675",
@@ -195,6 +187,38 @@
   {
    "name": "Criminal",
    "items": [
+    {
+     "title": "Oocyte 'Trafficking': Telangana High Court Grants Bail To Man Booked Based On Co-Accused's Confession, Cites No Specific Allegations",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/telangana-high-court/telangana-high-court-grants-bail-alleged-financier-sadhguru-healthcare-services-564452",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:31:03+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "100% Burn Injuries Not By Themselves A Ground To Discard Dying Declaration: Allahabad High Court Upholds Murder Conviction",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-100-percent-burns-dying-declaration-credibility-564462",
+     "source": "LiveLaw",
+     "date": "2026-12-31T06:10:37+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458",
+     "source": "LiveLaw",
+     "date": "2026-12-31T05:35:12+00:00",
+     "category": "Criminal"
+    },
+    {
+     "title": "Notice To Proposed Accused U/s. 223 BNSS Can Only Be After Complainant & Witness Statements: Allahabad High Court",
+     "excerpt": "The Court rejected a complainant's plea seeking a direction to the Magistrate to issue notice to the proposed accused first, holding that the stage for such notice had not yet arrived.",
+     "link": "https://www.verdictum.in/allahabad-high-court/2026ahclko92599-ullas-raghuvanshi-v-state-of-up-1628795",
+     "source": "Verdictum",
+     "date": "2026-12-31T05:30:27+00:00",
+     "category": "Criminal"
+    },
     {
      "title": "Allahabad High Court Asks Its Administrative Side To Examine Plea For Introducing Caveat Mechanism In Criminal Cases",
      "excerpt": "",
@@ -226,44 +250,52 @@
      "source": "LiveLaw",
      "date": "2026-12-30T12:00:13+00:00",
      "category": "Criminal"
-    },
-    {
-     "title": "Taking Undertrial Home Without Authorisation Is Gross Negligence: Madhya Pradesh High Court Upholds Removal Of Two Constables",
-     "excerpt": "The Court held that penalty flowed from constables' conduct before and after the escape, and not merely from the accused absconding.",
-     "link": "https://www.verdictum.in/madhya-pradesh-high-court/rukhadiya-chouhan-v-the-state-of-madhya-pradesh-constables-1628742",
-     "source": "Verdictum",
-     "date": "2026-12-30T10:30:20+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "\"Victim\" Under CrPC Not Restricted To Blood Relatives, May Include Close Friend Connected To Deceased: Calcutta High Court",
-     "excerpt": "The Court allowed the son of a deceased appellant to continue appeal against acquittal in murder case.",
-     "link": "https://www.verdictum.in/calcutta-high-court/jaganath-ganguly-v-state-of-west-bengal-victim-not-restricted-to-blood-relatives-1628735",
-     "source": "Verdictum",
-     "date": "2026-12-30T08:30:04+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392",
-     "source": "LiveLaw",
-     "date": "2026-12-30T07:41:13+00:00",
-     "category": "Criminal"
-    },
-    {
-     "title": "Criticising Municipal Corporator Over 'Pathetic' Roads Not Defamation, FIR Can't Be Used To Curb Dissent: Gujarat High Court",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/high-court/gujarat-high-court/gujarat-high-court-fir-public-dissent-grievance-against-municipal-corporator-564390",
-     "source": "LiveLaw",
-     "date": "2026-12-30T07:26:36+00:00",
-     "category": "Criminal"
     }
    ]
   },
   {
    "name": "Other",
    "items": [
+    {
+     "title": "CLC LEXCELLENCE 2027: Central Law College, Salem To Organise 5-Day National-Level Law Fest; Register By January 20",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/lawschool/news/clc-lexcellence-2027-central-law-college-salem-to-organise-5-day-national-level-law-fest-register-by-january-20-564449",
+     "source": "LiveLaw",
+     "date": "2026-12-31T04:39:28+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Legal Internship At International Financial Services Centres Authority (IFSCA)",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/job-updates/legal-internship-at-international-financial-services-centres-authority-ifsca-564448",
+     "source": "LiveLaw",
+     "date": "2026-12-31T04:37:56+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Engagement Of Apprentices At NHPC Limited",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/job-updates/engagement-of-apprentices-at-nhpc-limited-564447",
+     "source": "LiveLaw",
+     "date": "2026-12-31T04:35:24+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "District Public Prosecutor Vacancy At Kachchh District, Gujarat",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/job-updates/district-public-prosecutor-vacancy-at-kachchh-district-gujarat-564445",
+     "source": "LiveLaw",
+     "date": "2026-12-31T04:33:12+00:00",
+     "category": "Other"
+    },
+    {
+     "title": "Kompetenz- Kompetenz Without Remedy? Jurisdictional Challenges To Arbitration In India And Singapore",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/lawschool/articles/kompetenz-without-remedy-jurisdictional-challenges-arbitration-india-singapore-564426",
+     "source": "LiveLaw",
+     "date": "2026-12-31T04:30:19+00:00",
+     "category": "Other"
+    },
     {
      "title": "Manager (Legal) Vacancy At Abhyudaya Co-operative Bank Ltd",
      "excerpt": "",
@@ -286,46 +318,6 @@
      "link": "https://lawtrend.in/alternative-accommodation-landlord-perspective-delhi-high-court/",
      "source": "LawTrend",
      "date": "2026-12-30T08:05:59+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "जज AI का इस्तेमाल कर सकते हैं, लेकिन फैसले पर हस्ताक्षर से पहले हर तथ्य का सत्यापन जरूरी: दिल्ली हाईकोर्ट",
-     "excerpt": "दिल्ली हाईकोर्ट ने कहा है कि जज निर्धारित सीमाओं के भीतर आर्टिफिशियल इंटेलिजेंस (AI) का इस्तेमाल कर सकते हैं, लेकिन उससे प्राप्त सामग्री का विधिवत सत्यापन करना अनिवार्य है। कोर्ट ने अकासा एयर का संचालन करने वाली एसएनवी…",
-     "link": "https://lawtrend.in/delhi-high-court-judges-ai-use-verification-mandatory/",
-     "source": "LawTrend",
-     "date": "2026-12-30T07:21:06+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "Team Member Vacancy At Kotak Mahindra Bank Limited [Mumbai; Apply Now]",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/team-member-vacancy-at-kotak-mahindra-bank-limited-mumbai-564386",
-     "source": "LiveLaw",
-     "date": "2026-12-30T05:23:57+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "Project Senior Analyst Vacancy At Ernst & Young [Gurugram; Apply Now]",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/project-senior-analyst-vacancy-at-ernst-young-gurugram-564385",
-     "source": "LiveLaw",
-     "date": "2026-12-30T05:09:47+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "काला कोट, खाली जेब: आखिर जूनियर वकीलों से नाममात्र के पैसों में काम करने की उम्मीद क्यों की जाती है?",
-     "excerpt": "किसी जूनियर वकील से पूछिए कि उसका दिन कितने बजे शुरू हुआ, तो वह तुरंत जवाब दे देगा। लेकिन पूछिए कि इस महीने कितनी कमाई हुई, तो शायद वह मुस्कुराकर रह जाए या बात बदल दे। जूनियर अपने सीनियर से पहले कोर्ट पहुंचता है। फाइल…",
-     "link": "https://lawtrend.in/junior-advocates-low-income-stipend-legal-profession/",
-     "source": "LawTrend",
-     "date": "2026-12-30T05:05:45+00:00",
-     "category": "Other"
-    },
-    {
-     "title": "Black Coat, Empty Pocket: Why Are Junior Advocates Still Expected to Work for Almost Nothing?",
-     "excerpt": "Ask a junior advocate what time the day began and you will get an answer. Ask what the month paid and you may get a smile, a shrug, or a quick change of subject. The junior reaches court before the senior, finds the…",
-     "link": "https://lawtrend.in/junior-advocates-stipend-low-pay-india/",
-     "source": "LawTrend",
-     "date": "2026-12-30T04:50:42+00:00",
      "category": "Other"
     }
    ]
@@ -354,8 +346,8 @@
   },
   {
    "source": "Indian Kanoon (Supreme Court judgments)",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "items": 0
   },
   {
    "source": "PIB (Government of India)",
