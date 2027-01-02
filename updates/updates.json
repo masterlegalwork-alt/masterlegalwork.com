@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T15:26:31.867031+00:00",
+ "generated": "2027-01-02T20:50:03.182511+00:00",
  "categories": [
   {
    "name": "Supreme Court",
@@ -241,6 +241,14 @@
    "name": "Other",
    "items": [
     {
+     "title": "#TheLawChallenge : A Weekly Quiz For The Legally Curious By LiveLaw & QShala, Attractive Prizes For Winners",
+     "excerpt": "",
+     "link": "https://www.livelaw.in/top-stories/livelaw-and-qshala-weekly-quiz-564610",
+     "source": "LiveLaw",
+     "date": "2027-01-02T18:07:20+00:00",
+     "category": "Other"
+    },
+    {
      "title": "Legal Consultant Vacancy At Department of Revenue",
      "excerpt": "",
      "link": "https://www.verdictum.in/job-updates/department-of-revenue-1628964",
@@ -295,14 +303,6 @@
      "source": "LiveLaw",
      "date": "2027-01-02T05:23:40+00:00",
      "category": "Other"
-    },
-    {
-     "title": "Professor of Law (Contractual), Assistant Professor (Law) International Law (Contractual), And Assistant Professor (Law) Taxation Law (Contractual) Vacancy At National University of Study and Research in Law (NUSRL),…",
-     "excerpt": "",
-     "link": "https://www.livelaw.in/job-updates/professor-of-law-contractual-assistant-professor-law-international-law-contractual-and-assistant-professor-law-taxation-law-contractual-vacancy-at-national-university-of-study-and-research-in-law-nusrl-ranchi-564570",
-     "source": "LiveLaw",
-     "date": "2027-01-02T04:58:01+00:00",
-     "category": "Other"
     }
    ]
   }
@@ -311,7 +311,7 @@
   {
    "source": "LiveLaw",
    "ok": true,
-   "items": 53
+   "items": 51
   },
   {
    "source": "Bar & Bench",
